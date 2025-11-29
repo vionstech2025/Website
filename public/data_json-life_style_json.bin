@@ -1,0 +1,191 @@
+{
+    "data": [
+        {
+            "healthScore": "81.36",
+            "diabeticScore": 90.9442,
+            "vitalScore": 97.123252330916,
+            "bmi": "24.6097",
+            "bmr": "1590.3",
+            "BMISuggestions": "Your BMI is within a healthy range. Continue to maintain a balanced diet and ensure you are meeting your recommended nutrient values.",
+            "curr_cal": 359.1,
+            "curr_car": 46.74,
+            "curr_pro": 5.7,
+            "curr_fat": 17.1,
+            "curr_fib": 2.28,
+            "reco_cal": 1590.3,
+            "reco_car": 178.90875,
+            "reco_pro": 59.63625,
+            "reco_fat": 35.34,
+            "reco_fib": 39.7575,
+            "NutriScore_cal": 22.58064516129,
+            "NutriScore_car": 26.125049780964,
+            "NutriScore_pro": 9.557945041816,
+            "NutriScore_fat": 48.387096774194,
+            "NutriScore_fib": 5.7347670250896,
+            "OverallNutrientScore": 22.477100756671,
+            "NutriSug_cal": "Increase your Calories intake by 1231.2 kcal to reach the recommended value.",
+            "NutriSug_car": "Increase your Carbohydrates intake by 132.17 g to reach the recommended value.",
+            "NutriSug_pro": "Increase your Protein intake by 53.94 g to reach the recommended value.",
+            "NutriSug_fat": "Increase your Fat intake by 18.24 g to reach the recommended value.",
+            "NutriSug_fib": "Increase your Fiber intake by 37.48 g to reach the recommended value.",
+            "OverallLifeStyleScore": 56.448260546453,
+            "DetailedLifeStyleScore_nutscore": 22.477100756671,
+            "DetailedLifeStyleScore_excscore": 0,
+            "DetailedLifeStyleScore_waterscore": 45.789853572853,
+            "DetailedLifeStyleScore_alcoscore": 100,
+            "DetailedLifeStyleScore_smokescore": 100,
+            "detailedLifeStyleScore_sleep_score": 87.5,
+            "detailedLifeStyleScore_lfstyle_score": 0,
+            "Scientific_Suggestions_Details": [
+                "SUGAR SCORE FUNCTIONAL SUGGESTIONS",
+                "Continue monitoring your sugar score and maintain a diet rich in vegetables, lean proteins, and healthy fats. Regular physical activity, including both aerobic and anaerobic exercises, is recommended to sustain glycemic control.",
+                "Consider periodic monitoringong using Respyr  to monitor sugar score.",
+                "Maintain a healthy work-life balance to avoid burnout, which can negatively impact your sugar score and overall health.",
+                "LIVER SCORE FUNCTIONAL SUGGESTIONS",
+                "Continue with a diet rich in whole foods and low in processed sugars and fats. Regular physical activity, particularly aerobic exercises, is beneficial for maintaining liver health.",
+                "Consider regular liver function tests as part of your annual check-up, particularly if you have a history of liver conditions or are at risk due to lifestyle factors.",
+                "Focus on maintaining a positive outlook and reducing stress through activities like spending time in nature or engaging in creative hobbies, as these can contribute to better liver health.",
+                "Consider periodic monitoringong using Respyr  to monitor liver score.",
+                "RESPIRATORY SCORE FUNCTIONAL SUGGESTIONS",
+                "Incorporate respiratory muscle training exercises such as diaphragmatic breathing and pursed-lip breathing. Studies show that these exercises can improve lung function in individuals with respiratory conditions.",
+                "Engage in regular moderate-intensity aerobic exercise like walking, swimming, or cycling. Research indicates that these activities help improve lung capacity and overall respiratory health.",
+                "Consider adding foods rich in antioxidants, like vitamin C and E, to your diet. These nutrients have been linked to improved lung function and reduced inflammation.",
+                "Avoid exposure to secondhand smoke, air pollution, and other environmental toxins that can exacerbate respiratory issues. Consider using air purifiers in your living space if necessary.",
+                "Practice relaxation techniques, such as progressive muscle relaxation or guided imagery, to reduce anxiety and promote better respiratory health.",
+                "Consider regular monitoringong using Respyr  to monitor respiratory score, if no improvmentent after liefstyle chnages in 30 days check with doctor.",
+                "GUT SCORE FUNCTIONAL SUGGESTIONS",
+                "Continue with your current fiber-rich diet, including probiotics and prebiotics, to maintain a healthy gut microbiome. This will support good digestion and reduce the risk of gut-related issues.",
+                "Regular physical activity and maintaining good hydration levels are key to promoting long-term gut health.",
+                "Consider periodic monitoring using Respyr to track your gut score and ensure continued gut health.",
+                "Continue practicing stress management techniques like yoga or meditation to maintain a healthy gut-brain connection, which plays a crucial role in digestive health."
+            ],
+            "FoodTimingSugessions": [
+                "For adults, it is recommended to have a nutritious dinner to maintain energy levels.",
+                "For older adults, starting the day with a healthy breakfast is beneficial for overall health.",
+                "Focus on incorporating more fruits, vegetables, and whole grains into your meals."
+            ],
+            "exercisesDetails": {
+                "message": "Your respiratory score is below 70. These exercises are recommended to improve your condition.",
+                "workout": [
+                    {
+                        "duration": "10 min",
+                        "exercise": "Moderate Breathing Exercises"
+                    },
+                    {
+                        "duration": "10 min",
+                        "exercise": "Yoga"
+                    },
+                    {
+                        "duration": "5 min",
+                        "exercise": "burpees"
+                    },
+                    {
+                        "duration": "5 min",
+                        "exercise": "mountain climbers"
+                    },
+                    {
+                        "duration": "4 min",
+                        "exercise": "step aerobics"
+                    },
+                    {
+                        "duration": "5 min",
+                        "exercise": "Modified Push-ups"
+                    },
+                    {
+                        "duration": "2 min",
+                        "exercise": "streaching"
+                    },
+                    {
+                        "duration": "1 min",
+                        "exercise": "step aerobics"
+                    },
+                    {
+                        "duration": "6 min",
+                        "exercise": "cycling"
+                    },
+                    {
+                        "duration": "11 min",
+                        "exercise": "mountain climbers"
+                    }
+                ]
+            },
+            "score_raw_liver": "0.03719",
+            "score_liver": "99.9277",
+            "timestamp": 1756447936,
+            "blow_score": "53.782",
+            "bpm_pluse": null,
+            "spo2_data": null,
+            "checklist": "true",
+            "fat_sugar_score": 0,
+            "scientificCorrelationDetails": [
+                "RESPIRATORY SCORE FUNCTIONAL CORRELATION",
+                "Your score is below 70, correlating with reduced lung capacity and possibly exposure to air pollutants, smoking, or an inactive lifestyle. These factors lead to inflammation and impaired lung function. Poor posture and high stress levels may also correlate with restricted breathing, further decreasing respiratory efficiency.",
+                "GUT SCORE FUNCTIONAL CORRELATION",
+                "Your score is above 80, correlating with a diet rich in fiber, prebiotics, and probiotics, which promotes a healthy gut microbiome and optimal digestion. Regular consumption of fermented foods, such as yogurt, kefir, or pickled vegetables, correlates with good gut health and enhanced nutrient absorption. Hydration, regular physical activity, and effective stress management correlate with maintaining a healthy gut environment.",
+                "SUGAR SCORE FUNCTIONAL CORRELATION",
+                "Your score is above 80, correlating with a well-balanced diet rich in low-glycemic foods and fiber, helping to stabilize glucose. Regular physical activity improves insulin sensitivity, correlating with better glycemic control. Effective stress management also correlates with stable glucose levels.",
+                "LIVER SCORE FUNCTIONAL CORRELATION",
+                "Your score is above 80, correlating with a diet rich in antioxidants and low in processed fats, protecting the liver and reducing fat accumulation. Regular physical activity and limited alcohol intake correlate with healthy liver enzyme levels. Proper hydration and stress management further correlate with optimal liver function."
+            ],
+            "Sleep_Correlation": [
+                "SLEEP CORRELATION WITH BREATH SCORE",
+                "Your Sugar Score is good, correlating with proper sleep, which helps regulate glucose. However, chronic sleep deprivation may reduce insulin sensitivity, leading to future  sugar imbalances.",
+                "Your Liver Score is good, correlating with adequate sleep, which supports liver regeneration. However, over time, poor sleep can reduce liver detoxification efficiency and increase the risk of liver stress.",
+                "Your Respiratory Score is poor (<70), likely due to sleep deprivation, which is impairing lung recovery. Over time, this can lead to reduced lung function and chronic respiratory issues.",
+                "Your Gut Score is good, correlating with proper sleep, which supports gut microbiota balance. However, poor sleep in the long term may disrupt the gut-brain axis, leading to digestive issues."
+            ],
+            "Sleep_Suggestions": [
+                "SLEEP SUGESSIOS",
+                "Increase sleep by 1.00 hours to meet the recommended sleep duration."
+            ],
+            "Smoke_Correlation": [
+                "Your smoking consumption is zero, which eliminates harmful chemicals, allowing the lungs to function more efficiently by reducing inflammation and improving oxygen delivery. This reduces strain on the heart and blood vessels, leading to better blood sugar regulation, improved liver detoxification, and a healthier gut environment."
+            ],
+            "Smoke_Suggestions": [
+                "SMOKING+ SUGGESTIONS",
+                "Maintain zero smoking to improve lung capacity, support heart health, stabilize blood sugar, and protect your gut and liver from harmful toxins."
+            ],
+            "Water_Correlation": [
+                "WATER CORRELATION WITH BREATH SCORE",
+                "Your Sugar Score is good and correlates with adequate hydration, which is helping to regulate  sugar levels. However, insufficient water intake can concentrate glucose levels over time, leading to future  sugar imbalances.",
+                "Your Liver Score is good and correlates with proper hydration, which supports liver detoxification. However, chronic dehydration could reduce liver efficiency, increasing the risk of fatty liver disease in the future.",
+                "Your Respiratory Score is poor(<70), correlating with dehydration, which is thickening mucus and reducing respiratory efficiency. Chronic dehydration can lead to chronic respiratory issues like bronchitis.",
+                "Your Gut Score is good and correlates with proper hydration, supporting smooth digestion and nutrient absorption. However, chronic dehydration could slow digestion and lead to constipation in the future."
+            ],
+            "Water_Suggestions": [
+                "WATER SUGESSIOS",
+                "Increase water consumption by 1183.89 ml to meet your hydration needs."
+            ],
+            "Life_Style_Good_Suggestions_Less_Breath": [
+                "NA"
+            ],
+            "Excersise_Correlation": [
+                "EXCERSISE CORRELATION WITH BREATH SCORE",
+                "Your Sugar Score is good, indicating effective glucose regulation. However, a drop in exercise levels may correlate with decreased insulin sensitivity over time, potentially leading to future  sugar imbalances.",
+                "Your Liver Score is good, likely due to adequate exercise that helps reduce liver fat and inflammation. However, if exercise routines drop, fat accumulation around the liver may correlate with an increased risk of non-alcoholic fatty liver disease (NAFLD).",
+                "Your Respiratory Score is poor (<70), correlating with inactivity, which is reducing lung capacity and weakening respiratory muscles. This increases the risk of chronic respiratory issues.",
+                "Your Gut Score is good, correlating with physical activity that supports healthy digestion and gut microbiota. However, reduced exercise can correlate with slower gut motility, leading to potential future digestive problems."
+            ],
+            "Excersise_Suggestions": [
+                "EXERCISE SUGGESTIONS",
+                "Increase exercise by 30.33 minutes to meet the recommended daily activity levels."
+            ],
+            "Alcho_Correlation": [
+                "Your alcohol consumption is zero, the body maintains better overall balance, supporting stable blood sugar levels, optimal liver detoxification, stronger respiratory function, and a healthier gut environment. This creates a positive feedback loop where organs function efficiently without the burden of metabolizing alcohol, leading to improved metabolic, immune, and digestive health."
+            ],
+            "Alcho_Suggestions": [
+                "ALCOHOL SUGGESTIONS",
+                "Maintain zero alcohol consumption to promote balanced blood sugar, protect liver function, strengthen respiratory health, and support a healthy gut."
+            ],
+            "Detailed_LifeStyle_Score": {
+                "Food Intake Timing Score": 0,
+                "alcohol_score": 100,
+                "exercise_score": 0,
+                "nutrition_score": 22.477100756671,
+                "sleep_score": 87.5,
+                "smoking_score": 100,
+                "water_score": 45.789853572853
+            }
+        }
+    ]
+}
